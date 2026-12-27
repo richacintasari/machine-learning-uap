@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+requirements_backup*.txt
+models/indobert/model.safetensors
+.cache/
+AppData/
+.streamlit/*
+!.streamlit/config.toml
+models/indobert/.rmv/
+models/indobert/.vscode/

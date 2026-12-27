@@ -1,0 +1,1 @@
+{"vocab_size": 30000, "emb_dim": 128, "hidden": 128, "dropout": 0.4, "max_len": 64, "pad_idx": 0}
