@@ -16,8 +16,8 @@
 ## 2. Installation Steps
 
 ```bash
-git clone [ISI: URL repository]
-cd [ISI: nama folder]
+git clone [https://github.com/richacintasari/machine-learning-uap.git]
+cd [machine-learning-uap]
 python -m venv venv
 source venv/bin/activate      # Windows: venv\Scripts\activate
 pip install -r requirements.txt
