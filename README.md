@@ -64,4 +64,4 @@ Hasil pada data uji (12.583 ulasan):
 
 ## 5. Live Demo Link
 
-[ISI: URL aplikasi yang sudah di-deploy]
+[https://sentimenlybankdigital.streamlit.app/]
